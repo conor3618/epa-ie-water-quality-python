@@ -3,23 +3,23 @@
     "beach_id": "BPNBF230000030001",
     "name": "Gormanston Beach",
     "status": "Excellent",
-    "result_date": "2026-08-17",
-    "e_coli": "31",
-    "intestinal_enterococci": "<1",
+    "result_date": "2026-09-07",
+    "e_coli": "41",
+    "intestinal_enterococci": "1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
     "name": "Gormanston Beach",
     "status": "Excellent",
-    "result_date": "2026-07-27",
-    "e_coli": "<10",
+    "result_date": "2026-08-17",
+    "e_coli": "31",
     "intestinal_enterococci": "<1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -30,7 +30,18 @@
     "intestinal_enterococci": "1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
+  },
+  {
+    "beach_id": "BPNBF230000030001",
+    "name": "Gormanston Beach",
+    "status": "Good",
+    "result_date": "2026-06-15",
+    "e_coli": "285",
+    "intestinal_enterococci": "60",
+    "county": "Meath",
+    "local_authority": "Meath County Council",
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -41,18 +52,7 @@
     "intestinal_enterococci": "2",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
-  },
-  {
-    "beach_id": "BPNBF230000030001",
-    "name": "Gormanston Beach",
-    "status": "Excellent",
-    "result_date": "2025-09-08",
-    "e_coli": "183",
-    "intestinal_enterococci": "52",
-    "county": "Meath",
-    "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -63,7 +63,7 @@
     "intestinal_enterococci": "<1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -74,7 +74,7 @@
     "intestinal_enterococci": "<1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -85,7 +85,29 @@
     "intestinal_enterococci": "<1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
+  },
+  {
+    "beach_id": "BPNBF230000030001",
+    "name": "Gormanston Beach",
+    "status": "Excellent",
+    "result_date": "2025-05-26",
+    "e_coli": "31",
+    "intestinal_enterococci": "6",
+    "county": "Meath",
+    "local_authority": "Meath County Council",
+    "updated_at": "2026-11-28T16:35:13Z"
+  },
+  {
+    "beach_id": "BPNBF230000030001",
+    "name": "Gormanston Beach",
+    "status": "Excellent",
+    "result_date": "2024-09-09",
+    "e_coli": "<10",
+    "intestinal_enterococci": "1",
+    "county": "Meath",
+    "local_authority": "Meath County Council",
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -96,18 +118,18 @@
     "intestinal_enterococci": "22",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
     "name": "Gormanston Beach",
     "status": "Excellent",
-    "result_date": "2024-07-08",
-    "e_coli": "20",
-    "intestinal_enterococci": "17",
+    "result_date": "2024-07-30",
+    "e_coli": "31",
+    "intestinal_enterococci": "1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -118,7 +140,7 @@
     "intestinal_enterococci": "<1",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   },
   {
     "beach_id": "BPNBF230000030001",
@@ -129,6 +151,6 @@
     "intestinal_enterococci": "15",
     "county": "Meath",
     "local_authority": "Meath County Council",
-    "updated_at": "2026-11-28T02:26:50Z"
+    "updated_at": "2026-11-28T16:35:13Z"
   }
 ]
