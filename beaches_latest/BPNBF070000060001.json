@@ -1,11 +1,11 @@
 {
   "beach_id": "BPNBF070000060001",
   "name": "Shelley Banks",
-  "status": "Sufficient",
-  "result_date": "2026-11-23",
-  "e_coli": "738",
-  "intestinal_enterococci": "95",
+  "status": "Poor",
+  "result_date": "2026-09-21",
+  "e_coli": "1607",
+  "intestinal_enterococci": "360",
   "county": "Dublin",
   "local_authority": "Dublin City Council",
-  "updated_at": "2026-11-28T16:35:13Z"
+  "updated_at": "2026-11-29T01:00:28Z"
 }

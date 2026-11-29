@@ -2,10 +2,10 @@
   "beach_id": "BPNBF070000040003",
   "name": "North Bull Wall",
   "status": "Poor",
-  "result_date": "2026-11-23",
-  "e_coli": "2359",
-  "intestinal_enterococci": "520",
+  "result_date": "2026-09-21",
+  "e_coli": "1658",
+  "intestinal_enterococci": "660",
   "county": "Dublin",
   "local_authority": "Dublin City Council",
-  "updated_at": "2026-11-28T16:35:13Z"
+  "updated_at": "2026-11-29T01:00:28Z"
 }

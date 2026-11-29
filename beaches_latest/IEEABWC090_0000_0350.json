@@ -1,11 +1,11 @@
 {
   "beach_id": "IEEABWC090_0000_0350",
   "name": "Half Moon",
-  "status": "Poor",
-  "result_date": "2026-11-23",
-  "e_coli": "1198",
-  "intestinal_enterococci": "460",
+  "status": "Excellent",
+  "result_date": "2026-09-21",
+  "e_coli": "86",
+  "intestinal_enterococci": "26",
   "county": "Dublin",
   "local_authority": "Dublin City Council",
-  "updated_at": "2026-11-28T16:35:13Z"
+  "updated_at": "2026-11-29T01:00:28Z"
 }
