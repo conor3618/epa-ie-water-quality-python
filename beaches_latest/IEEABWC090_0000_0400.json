@@ -1,11 +1,11 @@
 {
   "beach_id": "IEEABWC090_0000_0400",
   "name": "Dollymount Strand",
-  "status": "Excellent",
-  "result_date": "2026-09-21",
-  "e_coli": "146",
-  "intestinal_enterococci": "14",
+  "status": "Poor",
+  "result_date": "2026-11-23",
+  "e_coli": "987",
+  "intestinal_enterococci": "260",
   "county": "Dublin",
   "local_authority": "Dublin City Council",
-  "updated_at": "2026-11-29T01:00:28Z"
+  "updated_at": "2026-11-29T16:42:00Z"
 }
