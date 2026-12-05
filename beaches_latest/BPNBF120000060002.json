@@ -2,10 +2,10 @@
   "beach_id": "BPNBF120000060002",
   "name": "Clifden Beach",
   "status": "Excellent",
-  "result_date": "2026-09-07",
-  "e_coli": "121",
-  "intestinal_enterococci": "69",
+  "result_date": "2026-07-13",
+  "e_coli": "20",
+  "intestinal_enterococci": "3",
   "county": "Galway",
   "local_authority": "Galway County Council",
-  "updated_at": "2026-12-04T21:48:00Z"
+  "updated_at": "2026-12-05T16:47:13Z"
 }
